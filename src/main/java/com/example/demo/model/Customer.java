@@ -31,7 +31,7 @@ public class Customer {
 	}
 	public void setGender(String gender) {
 		this.gender = gender;
-	}
+	}//variables
 	private String name;
 	private String city;
 	private String gender;
